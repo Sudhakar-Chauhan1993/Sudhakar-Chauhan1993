@@ -61,4 +61,4 @@ Each project has a demo video, setup steps, automated tests and a list of its li
 
 ## Tools
 
-Python, SQL, JavaScript · LangChain, LangGraph, Ollama, Claude API · SQLite, NumPy, pandas, SciPy, Pydantic · Streamlit, Node.js
+Python, SQL, JavaScript · LangChain, LangGraph, Ollama, SQLite, NumPy, pandas, SciPy, Pydantic · Streamlit, Node.js
