@@ -9,14 +9,14 @@ Senior Data Scientist at EPC Tech in Mumbai. I build AI tools for medical conten
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Sudhakar-Chauhan1993/journal-intelligence"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/journal-intelligence/main/docs/demo.gif" width="100%" alt="Journal Intelligence demo: from new articles to a reviewed summary"></a><br>
+<a href="https://github.com/Sudhakar-Chauhan1993/journal-intelligence"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/Sudhakar-Chauhan1993/main/demos/journal-intelligence.gif" width="100%" alt="Journal Intelligence demo: from new articles to a reviewed summary"></a><br>
 <b><a href="https://github.com/Sudhakar-Chauhan1993/journal-intelligence">Journal Intelligence</a></b><br>
 Collects articles from 83 medical journals and drafts six-section summaries with a local model. Code checks the numbers against the paper, then two people approve.<br>
 <a href="https://github.com/Sudhakar-Chauhan1993/journal-intelligence/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 9 MB)<br>
 <code>Python</code> <code>LangGraph</code> <code>Ollama</code> <code>PubMed</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sudhakar-Chauhan1993/news-intelligence"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/news-intelligence/main/docs/demo.gif" width="100%" alt="News Intelligence demo: an AI draft going through review"></a><br>
+<a href="https://github.com/Sudhakar-Chauhan1993/news-intelligence"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/Sudhakar-Chauhan1993/main/demos/news-intelligence.gif" width="100%" alt="News Intelligence demo: an AI draft going through review"></a><br>
 <b><a href="https://github.com/Sudhakar-Chauhan1993/news-intelligence">News Intelligence</a></b><br>
 Turns medical news feeds into a daily digest. The workflow stops anyone from approving a version they edited or recommended.<br>
 <a href="https://github.com/Sudhakar-Chauhan1993/news-intelligence/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 8 MB)<br>
@@ -25,14 +25,14 @@ Turns medical news feeds into a daily digest. The workflow stops anyone from app
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Sudhakar-Chauhan1993/search-service"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/search-service/main/docs/demo.gif" width="100%" alt="Search Service demo: suggestions, results and scores"></a><br>
+<a href="https://github.com/Sudhakar-Chauhan1993/search-service"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/Sudhakar-Chauhan1993/main/demos/search-service.gif" width="100%" alt="Search Service demo: suggestions, results and scores"></a><br>
 <b><a href="https://github.com/Sudhakar-Chauhan1993/search-service">Search Service</a></b><br>
 Hybrid search: "blurry eyesight" finds cataract. Combines keyword, meaning and recency scores, and can show them on every result.<br>
 <a href="https://github.com/Sudhakar-Chauhan1993/search-service/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 15 MB)<br>
 <code>Python</code> <code>SQLite FTS5</code> <code>ONNX embeddings</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sudhakar-Chauhan1993/clinical-content-assistant"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/clinical-content-assistant/main/docs/demo.gif" width="100%" alt="Clinical Content Assistant answering a question"></a><br>
+<a href="https://github.com/Sudhakar-Chauhan1993/clinical-content-assistant"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/Sudhakar-Chauhan1993/main/demos/clinical-content-assistant.gif" width="100%" alt="Clinical Content Assistant answering a question"></a><br>
 <b><a href="https://github.com/Sudhakar-Chauhan1993/clinical-content-assistant">Clinical Content Assistant</a></b><br>
 A help chatbot you add with one script tag. It answers from an FAQ and sends anything else to support.<br>
 <a href="https://github.com/Sudhakar-Chauhan1993/clinical-content-assistant/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 4 MB)<br>
@@ -41,7 +41,7 @@ A help chatbot you add with one script tag. It answers from an FAQ and sends any
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/people-you-may-know/main/docs/demo.gif" width="100%" alt="People You May Know demo: following a suggested doctor and seeing the next match"></a><br>
+<a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/Sudhakar-Chauhan1993/main/demos/people-you-may-know.gif" width="100%" alt="People You May Know demo: following a suggested doctor and seeing the next match"></a><br>
 <b><a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know">People You May Know</a></b><br>
 Suggests colleagues to doctors by speciality, interests, city and network, and shows the reason for every suggestion.<br>
 <a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 7 MB)<br>
