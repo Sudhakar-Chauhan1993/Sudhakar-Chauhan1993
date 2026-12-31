@@ -1,6 +1,6 @@
 # Sudhakar Chauhan
 
-Senior Data Scientist at EPC Tech in Mumbai. I build AI tools for medical content: summaries that people approve, search that understands meaning, and assistants that answer only from a trusted source.
+Senior Data Scientist at EPC Tech in Mumbai. I build AI tools for medical content: summaries that people approve, search that understands meaning, assistants that answer only from a trusted source, and recommendations that explain themselves.
 
 [Portfolio](https://syntaxxstudioo.com) · [LinkedIn](https://www.linkedin.com/in/sudhakar-chauhan-107164435) · [Kaggle](https://www.kaggle.com/sudhakarchauhan1993)
 
@@ -39,6 +39,16 @@ A help chatbot you add with one script tag. It answers from an FAQ and sends any
 <code>JavaScript</code> <code>Node.js</code> <code>Claude API (optional)</code>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know"><img src="https://raw.githubusercontent.com/Sudhakar-Chauhan1993/people-you-may-know/main/docs/demo.gif" width="100%" alt="People You May Know demo: following a suggested doctor and seeing the next match"></a><br>
+<b><a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know">People You May Know</a></b><br>
+Suggests colleagues to doctors by speciality, interests, city and network, and shows the reason for every suggestion.<br>
+<a href="https://github.com/Sudhakar-Chauhan1993/people-you-may-know/raw/main/docs/demo.mp4">Download the full video</a> (MP4, 7 MB)<br>
+<code>Python</code> <code>SciPy</code> <code>pandas</code> <code>JavaScript</code>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 Each project has a demo video, setup steps, automated tests and a list of its limits.
@@ -47,8 +57,8 @@ Each project has a demo video, setup steps, automated tests and a list of its li
 
 - **People decide.** AI drafts. A person approves before anything is published.
 - **Answers trace back to a source.** Summaries are checked against the paper, and the chatbot stays within its FAQ.
-- **Local first.** Three of the four projects run their models on your own servers, with no paid API. The chatbot needs no model by default.
+- **Local first.** Four of the five projects run their models on your own servers, with no paid API. The chatbot needs no model by default.
 
 ## Tools
 
-Python, SQL, JavaScript · LangChain, LangGraph, Ollama, Claude API · SQLite, NumPy, Pydantic · Streamlit, Node.js
+Python, SQL, JavaScript · LangChain, LangGraph, Ollama, Claude API · SQLite, NumPy, pandas, SciPy, Pydantic · Streamlit, Node.js
