@@ -47,7 +47,7 @@ Each project has a demo video, setup steps, automated tests and a list of its li
 
 - **People decide.** AI drafts. A person approves before anything is published.
 - **Answers trace back to a source.** Summaries are checked against the paper, and the chatbot stays within its FAQ.
-- **Local first.** Three of the four projects run their models on your own computer, with no paid API. The chatbot needs no model by default.
+- **Local first.** Three of the four projects run their models on your own servers, with no paid API. The chatbot needs no model by default.
 
 ## Tools
 
